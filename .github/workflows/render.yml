@@ -26,20 +26,15 @@ jobs:
   render:
     name: Render ${{ matrix.episode }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 360
     strategy:
       fail-fast: false
       matrix:
         episode:
-          - ep12-emperor-norton
           - ep13-charles-ponzi
-          - ep14-great-moon-hoax
           - ep15-lord-gordon-gordon
-          - ep16-soapy-smith
           - ep17-han-van-meegeren
           - ep18-yellow-kid-weil
-          - ep19-1904-marathon
-          - ep20-therese-humbert
 
     steps:
       - name: Checkout repository
