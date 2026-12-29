@@ -19,3 +19,9 @@ Click any `.mp4` link below, then click **Download raw file** (top-right button)
 | EP-20 | [ep20-therese-humbert-1080p.mp4](ep20-therese-humbert-1080p.mp4) | `1080 × 1920` | `28.67 s` | `54M` | Native render (`--raios 2`) |
 
 *(Original `540p` copies for EP-08 to EP-11 are also kept on this branch.)*
+
+## Native `720p` Batch (`720 × 1280` — EP-21 to EP-30)
+
+| Episode | File | Resolution | Duration | Size | Source |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| EP-21 | [ep21-cassie-chadwick-720p.mp4](ep21-cassie-chadwick-720p.mp4) | `720 × 1280` | `29.00 s` | `28M` | Native render (`720p --raios 2`) |
