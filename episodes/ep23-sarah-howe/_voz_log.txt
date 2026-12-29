@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 28.7 s -> no plano use NQ = 884
+  q0-138  Forty years before Charles Ponzi, this fortune teller ran a women-only Ponzi scheme in Boston.
+  q138-311  In 1879, Sarah Howe opened the Ladies' Deposit Company strictly for unmarried women.
+  q330-485  She promised eight percent interest every single month, supposedly funded by a secret Quaker charity.
+  q502-646  With zero advertising, word of mouth pulled in five hundred thousand dollars from twelve hundred women.
+  q666-860  When a newspaper exposed her in 1880, she did three years in prison, got out, and immediately opened another fake bank.
+quadro de cada palavra:
+  Forty@0 years@9 before@19 Charles@27 Ponzi,@36 this@56 fortune@61 teller@73 ran@82 a@85 women-only@86 Ponzi@103 scheme@115 in@125 Boston.@128 In@138 1879,@166 Sarah@201 Howe@218 opened@224 the@231 Ladies'@233 Deposit@243 Company@255 strictly@270 for@283 unmarried@289 women.@300 She@330 promised@335 eight@348 percent@352 interest@364 every@379 single@387 month,@396 supposedly@414 funded@431 by@443 a@444 secret@448 Quaker@459 charity.@470 With@502 zero@506 advertising,@517 word@542 of@548 mouth@550 pulled@560 in@570 five@572 hundred@582 thousand@590 dollars@601 from@614 twelve@617 hundred@628 women.@636 When@666 a@670 newspaper@671 exposed@686 her@699 in@704 1880,@705 she@734 did@738 three@743 years@750 in@759 prison,@762 got@780 out,@787 and@801 immediately@805 opened@822 another@830 fake@839 bank.@847

@@ -36,7 +36,7 @@ inline int prova(Historia& h, const Pedido& p, bool cru) {
 inline int filme(Historia& h, const Pedido& p, double e, Grau g, const string& nome, fs::file_time_type feito) {
   fs::path sai = p.pasta / "_obra" / nome; for (auto& s : p.so) { cena(h, s); fs::remove_all(sai / s); } double t = agora();
   for (auto& P : h.clipes) { vector<int> qs; for (int q = P.q0; q <= P.q1; q++) { qs.push_back(q); fs::path a = sai / P.nome / fmt("q%04d.jpg", q); if (p.so.empty() && fs::exists(a) && fs::last_write_time(a) < feito) fs::remove(a); } quadros(P, qs, sai / P.nome, e, g); }
-  fs::path o = p.saida.empty() ? p.pasta / (fs::absolute(p.pasta).lexically_normal().filename().string() + (nome == "rascunho" ? "-rascunho" : "") + ".mp4") : p.saida; bool som = !p.limpo && fs::exists(p.pasta / "som/mix.wav"); if (!som && !p.limpo) printf("   sem som/mix.wav: o filme sai mudo. Rode antes o comando som\n"); Montagem(h, p.pasta, sai, e, p.limpo).filme(o, som); printf("pronto: %s (%.0f s)\n", o.string().c_str(), agora() - t); return 0;
+  fs::path o = p.saida.empty() ? p.pasta / (fs::absolute(p.pasta).lexically_normal().filename().string() + (nome == "rascunho" ? "-rascunho" : nome == "720p" ? "-720p" : "") + ".mp4") : p.saida; bool som = !p.limpo && fs::exists(p.pasta / "som/mix.wav"); if (!som && !p.limpo) printf("   sem som/mix.wav: o filme sai mudo. Rode antes o comando som\n"); Montagem(h, p.pasta, sai, e, p.limpo).filme(o, som); printf("pronto: %s (%.0f s)\n", o.string().c_str(), agora() - t); return 0;
 }
 /// mede quanto a imagem anda por quadro. Camera parada quebra o estilo
 inline int medir(Historia& h) {
@@ -49,5 +49,5 @@ int main(int n, char** v) {
   if (p.acao == "voz") { if (p.itens.empty()) erro("falta o arquivo da gravacao"); voz(p.pasta, fs::absolute(p.itens[0])); return 0; }
   BOCA() = le_tempo(p.pasta).boca; Historia h = historia(); if (h.clipes.empty()) erro("a historia esta sem cenas"); for (auto& e : h.emendas) { cena(h, e.de).sai = {true, e.q, e.dx, e.dy, e.forca}; cena(h, e.para).entra = {true, e.q, e.dx, e.dy, e.forca}; } for (auto& c : h.clipes) c.prepara(); auto feito = fs::last_write_time(v[0]);
   if (p.acao == "prova") return prova(h, p, false); if (p.acao == "cenario") return prova(h, p, true); if (p.acao == "medir") return medir(h); if (p.acao == "som") { if (!h.som) erro("a historia nao tem som (campo .som)"); audio::mistura(p.pasta, h.nq, audio::velocidade(h.clipes, h.emendas, h.nq), h.som); return 0; }
-  if (p.acao == "rascunho") return filme(h, p, .5, {2, 4}, "rascunho", feito); if (p.acao == "final") return filme(h, p, 1, p.raios ? Grau{p.raios, p.raios * 2} : Grau{4, 8}, "final", feito); erro("nao conheco o comando " + p.acao);
+  if (p.acao == "rascunho") return filme(h, p, .5, {2, 4}, "rascunho", feito); if (p.acao == "720p") return filme(h, p, 2.0 / 3.0, p.raios ? Grau{p.raios, p.raios * 2} : Grau{2, 4}, "720p", feito); if (p.acao == "final") return filme(h, p, 1, p.raios ? Grau{p.raios, p.raios * 2} : Grau{4, 8}, "final", feito); erro("nao conheco o comando " + p.acao);
 }

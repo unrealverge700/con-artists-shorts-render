@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 29.0 s -> no plano use NQ = 894
+  q0-158  A blonde Frenchman walked into 1704 London claiming to be the first visitor ever from Taiwan.
+  q182-361  George Psalmanazar had never left Europe, yet he invented a whole fake alphabet, language, and wild backstory.
+  q389-553  British scholars were so fascinated that they invited him to debate astronomer Edmond Halley at the Royal Society.
+  q572-691  His completely made-up book became a massive bestseller across England for years.
+  q708-869  Eventually the holes in his story caught up with him, and he confessed in his memoirs that he made up every word.
+quadro de cada palavra:
+  A@0 blonde@2 Frenchman@13 walked@26 into@38 1704@46 London@70 claiming@86 to@96 be@98 the@101 first@103 visitor@114 ever@126 from@132 Taiwan.@138 George@182 Psalmanazar@192 had@213 never@216 left@222 Europe,@231 yet@249 he@255 invented@257 a@267 whole@272 fake@277 alphabet,@288 language,@309 and@328 wild@330 backstory.@341 British@389 scholars@397 were@415 so@418 fascinated@420 that@443 they@446 invited@451 him@464 to@465 debate@468 astronomer@478 Edmond@495 Halley@505 at@516 the@521 Royal@527 Society.@534 His@572 completely@577 made-up@590 book@600 became@616 a@624 massive@625 bestseller@637 across@654 England@663 for@672 years.@676 Eventually@708 the@728 holes@734 in@740 his@744 story@746 caught@756 up@763 with@767 him,@771 and@772 he@784 confessed@786 in@806 his@807 memoirs@810 that@831 he@835 made@837 up@843 every@849 word.@856

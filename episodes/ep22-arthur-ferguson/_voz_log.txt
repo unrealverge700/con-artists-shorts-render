@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 32.9 s -> no plano use NQ = 1010
+  q2-165  This Scottish con man allegedly sold Big Ben, Buckingham Palace, and the Statue of Liberty to tourists.
+  q190-374  The story goes that in the 1920s, Arthur Furguson claimed Britain was broke and quietly selling off landmarks.
+  q399-571  He took deposits of one thousand pounds for Big Ben, two thousand for the palace, and six thousand for Nelson's Column.
+  q591-757  Then he crossed the ocean, leased the White House for a hundred grand a year, and got caught trying to sell Lady Liberty.
+  q784-985  The wildest twist? Historians later found zero court records or grave, meaning the con man himself may be a hoax.
+quadro de cada palavra:
+  This@2 Scottish@6 con@19 man@25 allegedly@27 sold@48 Big@58 Ben,@65 Buckingham@84 Palace,@95 and@105 the@113 Statue@118 of@131 Liberty@133 to@142 tourists.@146 The@190 story@192 goes@202 that@219 in@222 the@225 1920s,@226 Arthur@258 Furguson@268 claimed@281 Britain@293 was@301 broke@305 and@315 quietly@324 selling@341 off@349 landmarks.@354 He@399 took@402 deposits@409 of@421 one@424 thousand@430 pounds@440 for@450 Big@453 Ben,@458 two@478 thousand@483 for@495 the@501 palace,@503 and@522 six@525 thousand@534 for@544 Nelson's@548 Column.@559 Then@591 he@595 crossed@597 the@608 ocean,@612 leased@629 the@636 White@640 House@650 for@657 a@660 hundred@663 grand@669 a@678 year,@679 and@689 got@699 caught@707 trying@718 to@724 sell@726 Lady@737 Liberty.@744 The@784 wildest@786 twist?@800 Historians@829 later@846 found@854 zero@861 court@872 records@881 or@893 grave,@895 meaning@905 the@921 con@933 man@941 himself@947 may@961 be@966 a@971 hoax.@976

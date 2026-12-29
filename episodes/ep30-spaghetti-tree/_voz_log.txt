@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 31.0 s -> no plano use NQ = 955
+  q0-183  On April first, 1957, the BBC convinced millions of Britons that spaghetti literally grows on trees.
+  q213-383  With a tiny budget of one hundred pounds, cameraman Charles de Jaeger draped boiled noodles over Swiss trees.
+  q401-557  Respected news anchor Richard Dimbleby narrated the report completely deadpan for eight million viewers.
+  q578-760  Because pasta was still rare in Britain, hundreds of people called the BBC asking how to grow their own.
+  q760-930  The BBC politely advised callers to stick a sprig of spaghetti in a tin of tomato sauce and hope for the best.
+quadro de cada palavra:
+  On@0 April@3 first,@16 1957,@24 the@60 BBC@76 convinced@79 millions@90 of@102 Britons@104 that@122 spaghetti@126 literally@138 grows@154 on@164 trees.@168 With@213 a@221 tiny@222 budget@228 of@239 one@241 hundred@246 pounds,@253 cameraman@275 Charles@288 de@299 Jaeger@303 draped@321 boiled@329 noodles@348 over@354 Swiss@359 trees.@369 Respected@401 news@416 anchor@424 Richard@436 Dimbleby@442 narrated@461 the@470 report@473 completely@487 deadpan@501 for@519 eight@525 million@531 viewers.@542 Because@578 pasta@585 was@595 still@599 rare@608 in@616 Britain,@618 hundreds@635 of@653 people@656 called@663 the@675 BBC@681 asking@688 how@700 to@703 grow@705 their@750 own.@757 The@760 BBC@768 politely@771 advised@783 callers@795 to@813 stick@816 a@823 sprig@824 of@833 spaghetti@835 in@856 a@859 tin@861 of@874 tomato@879 sauce@902 and@907 hope@909 for@913 the@915 best.@917

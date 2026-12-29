@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 28.2 s -> no plano use NQ = 870
+  q0-133  She borrowed millions from American banks by pretending to be Andrew Carnegie's secret daughter.
+  q158-331  In 1904 Cleveland, Cassie Chadwick forged five million dollars in notes signed with Carnegie's name.
+  q351-494  Bankers were so dazzled by the steel billionaire's supposed heiress that nobody bothered to call him.
+  q514-664  She racked up over a million dollars in loans until one creditor finally sued and blew her cover.
+  q689-845  Andrew Carnegie even showed up at her trial out of pure curiosity to see who had pulled it off.
+quadro de cada palavra:
+  She@0 borrowed@5 millions@14 from@27 American@31 banks@43 by@62 pretending@64 to@86 be@87 Andrew@89 Carnegie's@94 secret@109 daughter.@118 In@158 1904@162 Cleveland,@184 Cassie@205 Chadwick@214 forged@227 five@236 million@248 dollars@258 in@268 notes@271 signed@289 with@301 Carnegie's@304 name.@319 Bankers@351 were@360 so@363 dazzled@369 by@383 the@385 steel@389 billionaire's@400 supposed@416 heiress@430 that@456 nobody@459 bothered@468 to@477 call@480 him.@487 She@514 racked@519 up@529 over@532 a@537 million@538 dollars@551 in@560 loans@563 until@583 one@593 creditor@598 finally@609 sued@621 and@632 blew@638 her@649 cover.@652 Andrew@689 Carnegie@698 even@719 showed@722 up@731 at@735 her@738 trial@740 out@750 of@758 pure@764 curiosity@774 to@804 see@808 who@821 had@823 pulled@825 it@833 off.@834

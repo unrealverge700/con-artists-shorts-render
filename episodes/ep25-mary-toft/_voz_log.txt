@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 31.2 s -> no plano use NQ = 960
+  q0-168  In 1726, an Englishwoman fooled the King's own surgeon into believing she was giving birth to rabbits.
+  q197-379  Mary Toft's stunt worked so well that royal doctor Nathanael Saint Andre rushed straight to Surrey to investigate.
+  q400-581  After witnessing supposed deliveries, he stunned London by publishing an official report confirming sixteen rabbits.
+  q600-735  They brought Mary to London under strict watch, and suddenly not a single bunny showed up.
+  q758-936  Investigators caught her husband buying baby rabbits in town, she confessed, and the doctors became a national punchline.
+quadro de cada palavra:
+  In@0 1726,@2 an@40 Englishwoman@43 fooled@58 the@68 King's@70 own@82 surgeon@87 into@110 believing@113 she@127 was@130 giving@134 birth@141 to@149 rabbits.@154 Mary@197 Toft's@207 stunt@216 worked@231 so@237 well@241 that@261 royal@264 doctor@272 Nathanael@284 Saint@298 Andre@306 rushed@324 straight@329 to@343 Surrey@345 to@356 investigate.@360 After@400 witnessing@409 supposed@421 deliveries,@434 he@457 stunned@461 London@473 by@483 publishing@490 an@503 official@505 report@516 confirming@536 sixteen@550 rabbits.@567 They@600 brought@605 Mary@613 to@622 London@625 under@636 strict@642 watch,@653 and@672 suddenly@675 not@692 a@698 single@698 bunny@708 showed@718 up.@727 Investigators@758 caught@785 her@790 husband@792 buying@800 baby@811 rabbits@820 in@831 town,@834 she@851 confessed,@855 and@878 the@882 doctors@884 became@894 a@904 national@905 punchline.@922

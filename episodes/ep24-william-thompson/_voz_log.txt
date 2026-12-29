@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 30.1 s -> no plano use NQ = 927
+  q0-145  The phrase con man was invented because this guy simply asked strangers to hand over their watches.
+  q176-361  In 1849 New York, William Thompson dressed sharp, walked up to rich men, and pretended they were old friends.
+  q381-551  After a quick chat, he asked one bold question: do you have the confidence to lend me your watch until tomorrow?
+  q573-716  Shockingly, people actually said yes, and Thompson calmly walked away and never came back.
+  q736-903  When a victim spotted him on the street, the New York Herald dubbed him the Confidence Man, and the name stuck forever.
+quadro de cada palavra:
+  The@0 phrase@2 con@13 man@27 was@34 invented@39 because@56 this@79 guy@84 simply@90 asked@104 strangers@109 to@117 hand@119 over@124 their@127 watches.@131 In@176 1849@178 New@207 York,@210 William@229 Thompson@242 dressed@251 sharp,@257 walked@282 up@292 to@294 rich@298 men,@304 and@310 pretended@318 they@333 were@336 old@340 friends.@345 After@381 a@390 quick@391 chat,@397 he@412 asked@416 one@424 bold@431 question:@439 do@452 you@477 have@483 the@488 confidence@491 to@505 lend@507 me@512 your@514 watch@521 until@530 tomorrow?@537 Shockingly,@573 people@595 actually@602 said@613 yes,@620 and@640 Thompson@644 calmly@656 walked@667 away@676 and@683 never@690 came@698 back.@704 When@736 a@739 victim@741 spotted@750 him@762 on@763 the@766 street,@767 the@784 New@786 York@789 Herald@801 dubbed@809 him@826 the@829 Confidence@831 Man,@847 and@855 the@867 name@869 stuck@880 forever.@890

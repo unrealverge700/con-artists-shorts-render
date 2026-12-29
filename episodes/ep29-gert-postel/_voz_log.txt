@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 32.0 s -> no plano use NQ = 984
+  q1-165  A German mailman with zero medical training got hired as a top psychiatrist not once, but twice.
+  q192-368  In 1982, Gert Postel used a fake doctor name to become deputy public health officer in Flensburg.
+  q390-541  Even after getting caught with his real ID, he tried again in 1995 under his own name.
+  q567-755  He beat nearly forty actual physicians to become senior psychiatrist at a major clinic after giving a slick lecture.
+  q777-959  He racked up glowing reviews for eighteen months and was scheduled to interview for a professorship before a coworker recognized him.
+quadro de cada palavra:
+  A@1 German@3 mailman@14 with@33 zero@37 medical@48 training@59 got@77 hired@81 as@85 a@95 top@96 psychiatrist@103 not@129 once,@138 but@146 twice.@149 In@192 1982,@194 Gert@231 Postel@240 used@256 a@264 fake@266 doctor@275 name@289 to@297 become@300 deputy@309 public@320 health@329 officer@336 in@346 Flensburg.@349 Even@390 after@397 getting@406 caught@411 with@424 his@427 real@429 ID,@437 he@441 tried@443 again@457 in@470 1995@475 under@513 his@519 own@522 name.@525 He@567 beat@570 nearly@580 forty@586 actual@600 physicians@611 to@634 become@636 senior@645 psychiatrist@655 at@683 a@688 major@689 clinic@699 after@715 giving@724 a@729 slick@730 lecture.@741 He@777 racked@780 up@792 glowing@794 reviews@807 for@815 eighteen@819 months@828 and@847 was@851 scheduled@854 to@866 interview@872 for@881 a@885 professorship@886 before@911 a@919 coworker@920 recognized@939 him.@955

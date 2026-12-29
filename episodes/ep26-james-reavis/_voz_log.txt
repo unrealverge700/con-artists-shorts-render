@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 31.2 s -> no plano use NQ = 961
+  q0-162  One man forged old Spanish papers and convinced America he legally owned twelve million acres of Arizona.
+  q162-390  In the 1880s, James Reavis secretly planted fake land grants inside archives across Mexico and the United States.
+  q409-597  Major railroads and mines panicked and actually paid him off, while terrified settlers handed over cash to keep their homes.
+  q619-741  He lived like royalty as the Baron of Arizona until the government rejected his claim.
+  q765-936  So he sued the U.S. government for eleven million dollars, triggering an investigation that exposed every single forgery.
+quadro de cada palavra:
+  One@0 man@6 forged@12 old@25 Spanish@31 papers@42 and@59 convinced@64 America@77 he@98 legally@99 owned@108 twelve@114 million@125 acres@133 of@144 Arizona.@146 In@162 the@189 1880s,@191 James@221 Reavis@228 secretly@241 planted@257 fake@268 land@278 grants@287 inside@304 archives@313 across@325 Mexico@342 and@353 the@362 United@366 States.@375 Major@409 railroads@422 and@436 mines@438 panicked@450 and@468 actually@471 paid@481 him@488 off,@491 while@507 terrified@512 settlers@527 handed@543 over@554 cash@558 to@569 keep@571 their@576 homes.@584 He@619 lived@622 like@628 royalty@635 as@648 the@650 Baron@657 of@667 Arizona@670 until@692 the@700 government@702 rejected@713 his@725 claim.@729 So@765 he@769 sued@772 the@782 U.S.@789 government@793 for@804 eleven@807 million@817 dollars,@825 triggering@844 an@856 investigation@858 that@884 exposed@887 every@902 single@910 forgery.@920

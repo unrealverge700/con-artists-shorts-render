@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 31.4 s -> no plano use NQ = 967
+  q0-198  In 1925, one man got rich without forging a single banknote. He just ordered real ones from the official printer.
+  q225-393  Alves dos Reis forged letters from the Bank of Portugal and sent them to London printer Waterlow and Sons.
+  q414-562  Thinking it was a normal order, they printed two hundred thousand genuine five-hundred-escudo bills.
+  q580-772  That was a hundred million escudos, nearly one percent of Portugal's entire economy, and detectives couldn't spot a single fake.
+  q791-942  Because they weren't fake! The scam only collapsed when the real bank checked in with London by chance.
+quadro de cada palavra:
+  In@0 1925,@2 one@39 man@46 got@54 rich@61 without@64 forging@77 a@88 single@89 banknote.@98 He@134 just@137 ordered@143 real@152 ones@160 from@167 the@171 official@174 printer.@183 Alves@225 dos@236 Reis@242 forged@258 letters@272 from@282 the@286 Bank@288 of@296 Portugal@297 and@322 sent@326 them@332 to@335 London@338 printer@348 Waterlow@359 and@375 Sons.@378 Thinking@414 it@419 was@424 a@428 normal@429 order,@443 they@459 printed@463 two@474 hundred@481 thousand@489 genuine@504 five-hundred-escudo@518 bills.@548 That@580 was@588 a@592 hundred@593 million@600 escudos,@611 nearly@638 one@646 percent@652 of@663 Portugal's@665 entire@686 economy,@693 and@705 detectives@715 couldn't@733 spot@740 a@748 single@749 fake.@759 Because@791 they@798 weren't@801 fake!@809 The@839 scam@841 only@847 collapsed@859 when@875 the@879 real@881 bank@887 checked@897 in@907 with@909 London@913 by@922 chance.@927
