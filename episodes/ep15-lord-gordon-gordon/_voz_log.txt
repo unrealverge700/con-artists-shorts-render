@@ -1,0 +1,14 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 29.3 s -> no plano use NQ = 902
+  q2-136  A fake Scottish lord tricks America's richest railroad baron out of one million dollars.
+  q169-221  New York, 1871.
+  q241-389  He wears fine coats, hints at secret royal wealth, and claims he wants to buy the Erie Railroad.
+  q408-522  Tycoon Jay Gould hands him one million dollars in stock to seal the deal.
+  q538-608  The lord immediately sells it and flees to Canada.
+  q634-713  Gould sends a posse across the border to kidnap him back.
+  q737-877  Canadian Mounties arrest the kidnappers instead—nearly triggering a war between America and Canada.
+quadro de cada palavra:
+  A@2 fake@4 Scottish@11 lord@25 tricks@34 America's@46 richest@58 railroad@70 baron@84 out@93 of@100 one@104 million@107 dollars.@123 New@169 York,@172 1871.@191 He@241 wears@244 fine@252 coats,@261 hints@278 at@288 secret@290 royal@303 wealth,@308 and@319 claims@327 he@342 wants@343 to@350 buy@352 the@362 Erie@366 Railroad.@371 Tycoon@408 Jay@423 Gould@431 hands@447 him@450 one@452 million@457 dollars@474 in@483 stock@486 to@497 seal@500 the@508 deal.@510 The@538 lord@540 immediately@548 sells@561 it@570 and@577 flees@581 to@592 Canada.@594 Gould@634 sends@642 a@650 posse@651 across@661 the@669 border@671 to@679 kidnap@684 him@697 back.@700 Canadian@737 Mounties@750 arrest@762 the@773 kidnappers@775 instead—nearly@789 triggering@810 a@829 war@830 between@841 America@847 and@862 Canada.@864

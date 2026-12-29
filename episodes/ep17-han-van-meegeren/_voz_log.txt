@@ -1,0 +1,15 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 28.3 s -> no plano use NQ = 872
+  q0-155  A painter arrested for selling a priceless masterpiece to the Nazis saves himself with an insane confession.
+  q182-231  Netherlands, 1945.
+  q252-396  Police accuse Han van Meegeren of treason for selling a rare Vermeer painting to Hermann Goering.
+  q414-448  The penalty could be death.
+  q473-529  So he tells the judges the shocking truth.
+  q549-594  He didn't sell them a national treasure.
+  q602-634  He forged it himself.
+  q658-847  To prove it, guards hand him brushes—and he paints another masterpiece right under their eyes, turning a traitor into a folk hero.
+quadro de cada palavra:
+  A@0 painter@0 arrested@14 for@24 selling@28 a@36 priceless@37 masterpiece@53 to@73 the@81 Nazis@85 saves@97 himself@108 with@120 an@123 insane@125 confession.@138 Netherlands,@182 1945.@198 Police@252 accuse@271 Han@281 van@282 Meegeren@289 of@301 treason@307 for@324 selling@327 a@335 rare@336 Vermeer@345 painting@356 to@369 Hermann@375 Goering.@381 The@414 penalty@416 could@427 be@432 death.@434 So@473 he@478 tells@480 the@489 judges@491 the@503 shocking@505 truth.@517 He@549 didn't@552 sell@559 them@566 a@569 national@570 treasure.@582 He@602 forged@605 it@618 himself.@620 To@658 prove@661 it,@666 guards@677 hand@689 him@693 brushes—and@696 he@717 paints@722 another@731 masterpiece@738 right@759 under@768 their@773 eyes,@783 turning@797 a@806 traitor@807 into@819 a@825 folk@826 hero.@835

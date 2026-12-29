@@ -1,0 +1,15 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 28.5 s -> no plano use NQ = 880
+  q0-129  The first man to cross the finish line of an Olympic marathon rode eleven miles in a car.
+  q153-200  St. Louis, 1904.
+  q222-365  Fred Lorz cramped up, hopped in a passing automobile, and jogged the final stretch as a joke.
+  q390-460  Officials caught him and disqualified him on the spot.
+  q484-546  So they gave gold to Thomas Hicks instead.
+  q562-580  His secret?
+  q602-753  His trainers refused him water and fed him brandy, raw eggs, and rat poison called strychnine.
+  q772-855  He barely walked across the line—and still kept the gold medal.
+quadro de cada palavra:
+  The@0 first@2 man@12 to@17 cross@19 the@30 finish@32 line@42 of@47 an@49 Olympic@51 marathon@65 rode@84 eleven@92 miles@105 in@112 a@114 car.@115 St.@153 Louis,@156 1904.@161 Fred@222 Lorz@230 cramped@241 up,@267 hopped@269 in@277 a@279 passing@280 automobile,@289 and@303 jogged@314 the@325 final@328 stretch@336 as@349 a@352 joke.@353 Officials@390 caught@403 him@411 and@412 disqualified@416 him@439 on@440 the@445 spot.@447 So@484 they@489 gave@492 gold@497 to@508 Thomas@514 Hicks@524 instead.@530 His@562 secret?@566 His@602 trainers@608 refused@617 him@635 water@636 and@643 fed@649 him@661 brandy,@663 raw@680 eggs,@690 and@705 rat@709 poison@717 called@727 strychnine.@733 He@772 barely@776 walked@784 across@795 the@802 line—and@803 still@819 kept@831 the@837 gold@839 medal.@846

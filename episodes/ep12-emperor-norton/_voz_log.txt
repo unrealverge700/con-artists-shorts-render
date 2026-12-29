@@ -1,0 +1,18 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 40.3 s -> no plano use NQ = 1232
+  q4-151  A broke businessman marches into a newspaper office and declares himself Emperor of the United States.
+  q182-245  San Francisco, 1859.
+  q267-339  He just lost his fortune on a terrible bet on rice.
+  q363-401  Most cities would lock him up.
+  q421-524  San Francisco prints his decree and plays along for twenty-one years.
+  q548-614  He wears a tattered uniform with a feathered hat.
+  q636-689  He writes decrees firing Congress.
+  q708-845  He even prints his own fifty-cent imperial bills, and local restaurants actually accept them.
+  q871-919  Police officers salute him on the street.
+  q919-1035  In 1880, Emperor Norton dies completely broke.
+  q1056-1207  Yet ten thousand citizens line two miles of streets to give their fake emperor a royal funeral.
+quadro de cada palavra:
+  A@4 broke@6 businessman@15 marches@31 into@45 a@50 newspaper@51 office@66 and@84 declares@86 himself@97 Emperor@107 of@122 the@125 United@128 States.@136 San@182 Francisco,@190 1859.@215 He@267 just@270 lost@276 his@282 fortune@285 on@297 a@303 terrible@304 bet@315 on@322 rice.@330 Most@363 cities@374 would@381 lock@386 him@390 up.@393 San@421 Francisco@428 prints@443 his@453 decree@455 and@466 plays@475 along@486 for@495 twenty-one@497 years.@512 He@548 wears@551 a@559 tattered@560 uniform@573 with@589 a@592 feathered@593 hat.@602 He@636 writes@639 decrees@648 firing@662 Congress.@673 He@708 even@709 prints@720 his@728 own@733 fifty-cent@740 imperial@757 bills,@769 and@790 local@794 restaurants@802 actually@816 accept@827 them.@838 Police@871 officers@881 salute@890 him@901 on@902 the@906 street.@908 In@919 1880,@943 Emperor@974 Norton@984 dies@996 completely@1009 broke.@1022 Yet@1056 ten@1062 thousand@1070 citizens@1080 line@1096 two@1103 miles@1107 of@1116 streets@1122 to@1138 give@1149 their@1156 fake@1161 emperor@1173 a@1181 royal@1183 funeral.@1195

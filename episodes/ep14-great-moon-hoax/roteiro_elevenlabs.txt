@@ -1,0 +1,8 @@
+[excited] A New York newspaper prints breaking news that winged bat-men live on the Moon.
+[calm] New York, 1835.
+[mischievous] The Sun publishes six articles claiming astronomer John Herschel spotted unicorns, blue goats, and flying humans through a giant telescope.
+[impressed] Readers rush the newsstands and buy out every copy.
+[excited] The paper becomes a sensation overnight.
+[deadpan] Nobody checks with Herschel in South Africa.
+[chuckle] Because he had no idea any of it existed.
+[amused] It was pure sci-fi fiction disguised as news, and it sold thousands of papers before anyone figured it out.

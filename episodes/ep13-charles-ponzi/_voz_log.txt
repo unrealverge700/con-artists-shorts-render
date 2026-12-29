@@ -1,0 +1,16 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 33.3 s -> no plano use NQ = 1022
+  q0-122  A man promises to double your money in ninety days using postage stamps.
+  q153-192  Boston, 1920.
+  q192-336  He claims he buys cheap mail coupons abroad and cashes them for profit in America.
+  q363-456  Crowds line up outside his office, throwing cash through the window.
+  q480-507  Only one problem.
+  q527-626  Only twenty-seven thousand coupons even existed in the world.
+  q653-717  Charles Ponzi wasn't buying stamps at all.
+  q737-828  He was simply paying early investors with new investors' cash.
+  q849-997  When it collapsed, twenty million dollars vanished—and his name became the word for every scam like it.
+quadro de cada palavra:
+  A@0 man@2 promises@13 to@27 double@30 your@41 money@45 in@56 ninety@64 days@85 using@92 postage@96 stamps.@106 Boston,@153 1920.@168 He@192 claims@211 he@226 buys@228 cheap@238 mail@246 coupons@254 abroad@266 and@277 cashes@285 them@300 for@305 profit@308 in@318 America.@320 Crowds@363 line@376 up@384 outside@387 his@399 office,@401 throwing@416 cash@426 through@437 the@444 window.@446 Only@480 one@489 problem.@495 Only@527 twenty-seven@536 thousand@554 coupons@567 even@587 existed@592 in@606 the@610 world.@612 Charles@653 Ponzi@664 wasn't@677 buying@686 stamps@694 at@704 all.@707 He@737 was@740 simply@743 paying@752 early@765 investors@772 with@792 new@795 investors'@803 cash.@814 When@849 it@852 collapsed,@854 twenty@874 million@884 dollars@893 vanished—and@901 his@910 name@919 became@925 the@935 word@939 for@958 every@963 scam@970 like@982 it.@992

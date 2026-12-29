@@ -1,0 +1,15 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 29.4 s -> no plano use NQ = 906
+  q0-109  A street salesman wraps hundred-dollar bills inside ordinary bars of soap.
+  q135-178  Denver, 1880s.
+  q195-303  He tosses the prize bars into a big pile and sells every bar for a dollar.
+  q331-453  A lucky stranger buys one, rips it open, and waves a crisp hundred-dollar bill.
+  q477-537  The crowd goes wild and bids on the rest.
+  q561-615  Except the lucky winner was part of his gang.
+  q628-747  Through slick sleight of hand, real customers only ever bought plain nickel soap.
+  q768-881  Even after cops arrested him, they forgot his name and wrote "Soapy."
+quadro de cada palavra:
+  A@0 street@2 salesman@12 wraps@25 hundred-dollar@37 bills@52 inside@63 ordinary@78 bars@86 of@96 soap.@97 Denver,@135 1880s.@152 He@195 tosses@197 the@207 prize@209 bars@219 into@230 a@234 big@235 pile@241 and@247 sells@259 every@272 bar@279 for@287 a@291 dollar.@291 A@331 lucky@333 stranger@342 buys@354 one,@363 rips@374 it@382 open,@384 and@392 waves@400 a@414 crisp@414 hundred-dollar@429 bill.@442 The@477 crowd@480 goes@488 wild@496 and@508 bids@511 on@519 the@522 rest.@524 Except@561 the@570 lucky@572 winner@579 was@586 part@590 of@597 his@599 gang.@603 Through@628 slick@633 sleight@642 of@652 hand,@657 real@671 customers@680 only@694 ever@703 bought@708 plain@719 nickel@726 soap.@734 Even@768 after@775 cops@782 arrested@792 him,@802 they@815 forgot@818 his@827 name@831 and@837 wrote@846 "Soapy."@863

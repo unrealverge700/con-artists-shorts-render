@@ -1,0 +1,14 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 27.9 s -> no plano use NQ = 860
+  q1-125  A Parisian woman lived like royalty for twenty years by pointing at a locked safe.
+  q152-194  Paris, 1902.
+  q213-354  Therese Humbert claimed it held a hundred-million-franc fortune left by an American millionaire.
+  q373-489  Bankers lent her fortunes against the mystery safe, and nobody was allowed to open it.
+  q506-591  She even paid her brothers to pose as rival heirs in court.
+  q611-682  Finally, a judge ordered the safe cracked open.
+  q703-834  Inside sat old newspapers, a single trouser button, and one Italian coin.
+quadro de cada palavra:
+  A@1 Parisian@2 woman@15 lived@21 like@29 royalty@41 for@55 twenty@58 years@66 by@84 pointing@88 at@99 a@101 locked@102 safe.@111 Paris,@152 1902.@167 Therese@213 Humbert@225 claimed@238 it@247 held@252 a@256 hundred-million-franc@258 fortune@288 left@308 by@319 an@322 American@324 millionaire.@337 Bankers@373 lent@385 her@390 fortunes@393 against@407 the@416 mystery@418 safe,@428 and@437 nobody@446 was@459 allowed@464 to@471 open@474 it.@482 She@506 even@512 paid@517 her@524 brothers@527 to@542 pose@544 as@550 rival@554 heirs@567 in@576 court.@579 Finally,@611 a@628 judge@630 ordered@635 the@649 safe@651 cracked@659 open.@673 Inside@703 sat@717 old@727 newspapers,@733 a@760 single@762 trouser@772 button,@782 and@798 one@802 Italian@809 coin.@821

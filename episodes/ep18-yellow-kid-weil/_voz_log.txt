@@ -1,0 +1,13 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 26.8 s -> no plano use NQ = 827
+  q0-124  A con man rents an empty bank building and hires an entire cast of fake bankers.
+  q142-195  Chicago, early 1900s.
+  q215-376  Joseph "Yellow Kid" Weil fills the lobby with fake tellers, fake customers, and loud ringing phones.
+  q393-503  He walks a rich target straight inside to prove his "inside deal" is real.
+  q522-656  The victim watches people shove cash across the counter and eagerly hands over his own fortune.
+  q677-802  The moment the target walks out the door, every teller packs up and vanishes before sunset.
+quadro de cada palavra:
+  A@0 con@2 man@17 rents@22 an@29 empty@31 bank@37 building@44 and@60 hires@63 an@68 entire@70 cast@79 of@91 fake@96 bankers.@109 Chicago,@142 early@162 1900s.@169 Joseph@215 "Yellow@228 Kid"@235 Weil@243 fills@259 the@268 lobby@271 with@280 fake@283 tellers,@290 fake@310 customers,@316 and@337 loud@341 ringing@352 phones.@360 He@393 walks@395 a@416 rich@419 target@424 straight@437 inside@453 to@462 prove@465 his@472 "inside@475 deal"@483 is@487 real.@490 The@522 victim@525 watches@534 people@546 shove@554 cash@562 across@572 the@579 counter@582 and@593 eagerly@600 hands@615 over@624 his@630 own@633 fortune.@639 The@677 moment@679 the@688 target@690 walks@702 out@709 the@713 door,@715 every@730 teller@739 packs@748 up@758 and@763 vanishes@765 before@779 sunset.@788

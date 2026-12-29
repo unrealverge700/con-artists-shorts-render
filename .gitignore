@@ -1,0 +1,5 @@
+episodes/*/_obra/
+episodes/*/som/mix.wav
+episodes/*/som/voz.wav
+out/
+*.mp4

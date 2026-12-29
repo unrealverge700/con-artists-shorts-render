@@ -1,0 +1,15 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 32.5 s -> no plano use NQ = 998
+  q0-118  A New York newspaper prints breaking news that winged bat-men live on the Moon.
+  q146-198  New York, 1835.
+  q223-413  The Sun publishes six articles claiming astronomer John Herschel spotted unicorns, blue goats, and flying humans through a giant telescope.
+  q413-546  Readers rush the newsstands and buy out every copy.
+  q546-621  The paper becomes a sensation overnight.
+  q641-699  Nobody checks with Herschel in South Africa.
+  q710-770  Because he had no idea any of it existed.
+  q792-974  It was pure sci-fi fiction disguised as news—and it sold thousands of papers before anyone figured it out.
+quadro de cada palavra:
+  A@0 New@2 York@6 newspaper@17 prints@30 breaking@40 news@57 that@68 winged@74 bat-men@82 live@92 on@96 the@97 Moon.@99 New@146 York,@150 1835.@165 The@223 Sun@225 publishes@234 six@245 articles@255 claiming@274 astronomer@284 John@299 Herschel@306 spotted@322 unicorns,@333 blue@342 goats,@347 and@352 flying@357 humans@366 through@380 a@388 giant@390 telescope.@395 Readers@413 rush@432 the@467 newsstands@472 and@498 buy@510 out@516 every@528 copy.@534 The@546 paper@566 becomes@576 a@585 sensation@586 overnight.@608 Nobody@641 checks@653 with@662 Herschel@665 in@675 South@678 Africa.@685 Because@710 he@719 had@720 no@723 idea@725 any@728 of@741 it@743 existed.@758 It@792 was@807 pure@815 sci-fi@819 fiction@827 disguised@845 as@853 news—and@859 it@887 sold@893 thousands@901 of@915 papers@917 before@934 anyone@944 figured@953 it@962 out.@964
