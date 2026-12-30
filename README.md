@@ -25,3 +25,12 @@ Click any `.mp4` link below, then click **Download raw file** (top-right button)
 | Episode | File | Resolution | Duration | Size | Source |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | EP-21 | [ep21-cassie-chadwick-720p.mp4](ep21-cassie-chadwick-720p.mp4) | `720 × 1280` | `29.00 s` | `28M` | Native render (`720p --raios 2`) |
+| EP-22 | [ep22-arthur-ferguson-720p.mp4](ep22-arthur-ferguson-720p.mp4) | `720 × 1280` | `33.67 s` | `29M` | Native render (`720p --raios 2`) |
+| EP-23 | [ep23-sarah-howe-720p.mp4](ep23-sarah-howe-720p.mp4) | `720 × 1280` | `29.47 s` | `28M` | Native render (`720p --raios 2`) |
+| EP-24 | [ep24-william-thompson-720p.mp4](ep24-william-thompson-720p.mp4) | `720 × 1280` | `30.90 s` | `28M` | Native render (`720p --raios 2`) |
+| EP-25 | [ep25-mary-toft-720p.mp4](ep25-mary-toft-720p.mp4) | `720 × 1280` | `32.00 s` | `28M` | Native render (`720p --raios 2`) |
+| EP-26 | [ep26-james-reavis-720p.mp4](ep26-james-reavis-720p.mp4) | `720 × 1280` | `32.03 s` | `28M` | Native render (`720p --raios 2`) |
+| EP-27 | [ep27-alves-dos-reis-720p.mp4](ep27-alves-dos-reis-720p.mp4) | `720 × 1280` | `32.23 s` | `30M` | Native render (`720p --raios 2`) |
+| EP-28 | [ep28-george-psalmanazar-720p.mp4](ep28-george-psalmanazar-720p.mp4) | `720 × 1280` | `29.80 s` | `26M` | Native render (`720p --raios 2`) |
+| EP-29 | [ep29-gert-postel-720p.mp4](ep29-gert-postel-720p.mp4) | `720 × 1280` | `32.80 s` | `29M` | Native render (`720p --raios 2`) |
+| EP-30 | [ep30-spaghetti-tree-720p.mp4](ep30-spaghetti-tree-720p.mp4) | `720 × 1280` | `31.83 s` | `27M` | Native render (`720p --raios 2`) |
