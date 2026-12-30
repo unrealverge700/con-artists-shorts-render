@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 24.3 s -> no plano use NQ = 754
+  q1-116  Gujarat ke ek khet mein gaon walon ne nakli IPL bana kar Russia ke juaariyon ko thag liya!
+  q135-297  2022 mein Vadnagar ke ek farm par 400 rupaye dihadi wale mazdooron ko Chennai aur Mumbai ki jersey pehnayi gayi.
+  q309-445  Speaker par fake crowd noise chalta tha aur ek banda Harsha Bhogle ki awaaz mein commentary karta tha!
+  q459-596  Match YouTube par live stream hota tha aur walkie-talkie se umpire ko bataya jaata tha kab out dena hai.
+  q608-729  Quarter-final tak sab badhiya chala, lekin semi-final se pehle asli police ground par aa pahunchi!
+quadro de cada palavra:
+  Gujarat@1 ke@13 ek@15 khet@18 mein@26 gaon@33 walon@39 ne@45 nakli@48 IPL@55 bana@66 kar@72 Russia@75 ke@87 juaariyon@90 ko@99 thag@103 liya!@109 2022@135 mein@154 Vadnagar@159 ke@169 ek@172 farm@176 par@184 400@187 rupaye@203 dihadi@208 wale@218 mazdooron@223 ko@234 Chennai@248 aur@259 Mumbai@262 ki@271 jersey@275 pehnayi@284 gayi.@291 Speaker@309 par@321 fake@326 crowd@331 noise@335 chalta@342 tha@352 aur@371 ek@374 banda@378 Harsha@384 Bhogle@395 ki@404 awaaz@408 mein@417 commentary@421 karta@432 tha!@439 Match@459 YouTube@468 par@475 live@479 stream@485 hota@493 tha@499 aur@502 walkie-talkie@512 se@532 umpire@536 ko@544 bataya@548 jaata@555 tha@562 kab@576 out@580 dena@585 hai.@591 Quarter-final@608 tak@624 sab@628 badhiya@633 chala,@640 lekin@655 semi-final@662 se@677 pehle@681 asli@691 police@698 ground@708 par@714 aa@718 pahunchi!@720

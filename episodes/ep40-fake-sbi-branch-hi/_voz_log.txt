@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 24.5 s -> no plano use NQ = 758
+  q0-118  Chhattisgarh ke ek gaon mein thagon ne raaton-raat SBI ki poori nakli branch hi khol di!
+  q133-284  September 2024 mein Sakti zille ke Chhapora gaon mein 7 hazar mahine kiraye par ek dukan li gayi.
+  q296-439  Andar asli jaise counter, logo aur Raipur Regional Manager ki farzi mohar tak lagayi gayi thi!
+  q440-594  Un logon ne 6 berozgar yuvaon se 2 se 6 lakh rupaye lekar unhein manager aur cashier bana kar bitha diya.
+  q607-733  Ek gaon wale ko shaq hua toh asli SBI manager bhesh badalkar aaya, aur poora bhanda phoot gaya!
+quadro de cada palavra:
+  Chhattisgarh@0 ke@15 ek@17 gaon@21 mein@29 thagon@34 ne@43 raaton-raat@46 SBI@65 ki@76 poori@80 nakli@87 branch@96 hi@105 khol@106 di!@111 September@133 2024@142 mein@166 Sakti@170 zille@180 ke@188 Chhapora@191 gaon@203 mein@210 7@221 hazar@231 mahine@239 kiraye@252 par@260 ek@264 dukan@266 li@275 gayi.@279 Andar@296 asli@303 jaise@310 counter,@317 logo@335 aur@354 Raipur@357 Regional@368 Manager@378 ki@387 farzi@391 mohar@401 tak@407 lagayi@412 gayi@421 thi!@433 Un@440 logon@442 ne@450 6@452 berozgar@460 yuvaon@473 se@481 2@495 se@504 6@507 lakh@515 rupaye@519 lekar@526 unhein@534 manager@540 aur@558 cashier@562 bana@572 kar@578 bitha@582 diya.@587 Ek@607 gaon@612 wale@618 ko@623 shaq@626 hua@633 toh@639 asli@643 SBI@652 manager@661 bhesh@670 badalkar@677 aaya,@687 aur@700 poora@703 bhanda@712 phoot@721 gaya!@726

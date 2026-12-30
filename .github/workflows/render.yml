@@ -18,10 +18,10 @@ on:
           - "2"
           - "4"
         default: "2"
-      upscale_rascunho:
-        description: "If mode=rascunho, upscale output to 1080x1920 via FFmpeg Lanczos"
+      upscale_to_1080p:
+        description: "If mode=720p or rascunho, also upscale output to 1080x1920 via FFmpeg Lanczos"
         type: boolean
-        default: false
+        default: true
 
 jobs:
   render:
@@ -32,15 +32,19 @@ jobs:
       fail-fast: false
       matrix:
         episode:
-          - ep22-arthur-ferguson
-          - ep23-sarah-howe
-          - ep24-william-thompson
-          - ep25-mary-toft
-          - ep26-james-reavis
-          - ep27-alves-dos-reis
-          - ep28-george-psalmanazar
-          - ep29-gert-postel
-          - ep30-spaghetti-tree
+          - ep31-natwarlal-hi
+          - ep32-telgi-hi
+          - ep33-harshad-mehta-hi
+          - ep34-ramar-pillai-hi
+          - ep35-fake-toll-plaza-hi
+          - ep36-fake-police-station-hi
+          - ep37-fake-ipl-hi
+          - ep38-stolen-bridge-hi
+          - ep39-stolen-mobile-tower-hi
+          - ep40-fake-sbi-branch-hi
+          - ep41-monkey-man-delhi-hi
+          - ep42-stolen-train-engine-hi
+          - ep43-stolen-pond-hi
 
     steps:
       - name: Checkout repository
@@ -58,40 +62,52 @@ jobs:
           ffmpeg -y -v error -i "$EP/som/mix.flac" "$EP/som/mix.wav"
           ls -lh "$EP/som/mix.wav"
 
-      - name: Render episode
+      - name: Render episode (and upscale to 1080p)
         run: |
           set -euo pipefail
           EP="episodes/${{ matrix.episode }}"
           MODE="${{ inputs.mode || '720p' }}"
           RAIOS="${{ inputs.raios || '2' }}"
+          UPSCALE="${{ inputs.upscale_to_1080p }}"
           mkdir -p out
-          OUT="out/${{ matrix.episode }}.mp4"
+          OUT720="out/${{ matrix.episode }}-720p.mp4"
+          OUT1080="out/${{ matrix.episode }}-1080p.mp4"
 
           if [ "$MODE" = "720p" ]; then
-            skills/historias-em-codigo/historia.sh 720p "$EP" --raios "$RAIOS" --saida "$OUT"
+            skills/historias-em-codigo/historia.sh 720p "$EP" --raios "$RAIOS" --saida "$OUT720"
+            ffprobe -v error -show_entries format=duration,size \
+              -show_entries stream=codec_name,width,height,r_frame_rate \
+              -of default=noprint_wrappers=1 "$OUT720"
+            if [ "$UPSCALE" = "true" ]; then
+              echo "Upscaling 720p -> 1080p..."
+              ffmpeg -y -v error -i "$OUT720" \
+                -vf "scale=1080:1920:flags=lanczos,unsharp=3:3:0.4:3:3:0.0" \
+                -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p \
+                -c:a copy -movflags +faststart "$OUT1080"
+              ffprobe -v error -show_entries format=duration,size \
+                -show_entries stream=codec_name,width,height,r_frame_rate \
+                -of default=noprint_wrappers=1 "$OUT1080"
+            fi
           elif [ "$MODE" = "final" ]; then
-            skills/historias-em-codigo/historia.sh final "$EP" --raios "$RAIOS" --saida "$OUT"
+            skills/historias-em-codigo/historia.sh final "$EP" --raios "$RAIOS" --saida "$OUT1080"
+            ffprobe -v error -show_entries format=duration,size \
+              -show_entries stream=codec_name,width,height,r_frame_rate \
+              -of default=noprint_wrappers=1 "$OUT1080"
           else
             RAW="out/${{ matrix.episode }}-540p.mp4"
             skills/historias-em-codigo/historia.sh rascunho "$EP" --saida "$RAW"
-            if [ "${{ inputs.upscale_rascunho }}" = "true" ]; then
+            if [ "$UPSCALE" = "true" ]; then
               ffmpeg -y -v error -i "$RAW" \
                 -vf "scale=1080:1920:flags=lanczos,unsharp=3:3:0.4:3:3:0.0" \
                 -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p \
-                -c:a copy -movflags +faststart "$OUT"
-            else
-              mv "$RAW" "$OUT"
+                -c:a copy -movflags +faststart "$OUT1080"
             fi
           fi
 
-          ffprobe -v error -show_entries format=duration,size \
-            -show_entries stream=codec_name,width,height,r_frame_rate \
-            -of default=noprint_wrappers=1 "$OUT"
-
-      - name: Upload rendered MP4 artifact
+      - name: Upload rendered MP4 artifacts
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.episode }}
-          path: out/${{ matrix.episode }}.mp4
+          path: out/*.mp4
           if-no-files-found: error
           retention-days: 30

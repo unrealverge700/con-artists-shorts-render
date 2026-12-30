@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 22.4 s -> no plano use NQ = 695
+  q0-131  1992 mein ek stockbroker ne nakli bank receipts se poore desh ka share market hila diya!
+  q142-244  Naam tha Harshad Mehta, jise Dalal Street par Big Bull kaha jaata tha.
+  q260-403  Usne banks ke ready-forward system ki kamzori pakdi aur farzi bank receipts se hazaron crore utha liye.
+  q419-513  Woh paisa share market mein lagakar usne shares ke daam aasman par pahuncha diye!
+  q527-670  Jab yeh 4 hazar crore ka ghotala khula, toh market gir gaya aur poore banking system ke niyam badalne pade!
+quadro de cada palavra:
+  1992@0 mein@24 ek@28 stockbroker@30 ne@45 nakli@50 bank@59 receipts@67 se@78 poore@82 desh@89 ka@98 share@101 market@108 hila@118 diya!@122 Naam@142 tha@150 Harshad@153 Mehta,@165 jise@185 Dalal@192 Street@201 par@211 Big@216 Bull@221 kaha@227 jaata@232 tha.@238 Usne@260 banks@267 ke@276 ready-forward@281 system@296 ki@305 kamzori@308 pakdi@318 aur@334 farzi@338 bank@348 receipts@355 se@366 hazaron@371 crore@382 utha@387 liye.@396 Woh@419 paisa@422 share@430 market@436 mein@445 lagakar@449 usne@457 shares@463 ke@473 daam@477 aasman@484 par@495 pahuncha@498 diye!@506 Jab@527 yeh@533 4@537 hazar@546 crore@552 ka@559 ghotala@562 khula,@572 toh@585 market@592 gir@602 gaya@607 aur@612 poore@616 banking@626 system@635 ke@644 niyam@647 badalne@654 pade!@662

@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 24.7 s -> no plano use NQ = 766
+  q3-108  Is bande ne Taj Mahal, Lal Qila aur Parliament House tak bech diya tha!
+  q122-251  Asli naam tha Mithilesh Kumar Srivastava, lekin poora desh use Natwarlal ke naam se jaanta hai.
+  q265-417  Bihar ke is thag ne Rashtrapati Bhavan aur 545 sansadon samet Sansad Bhavan ke bhi farzi saude kar diye.
+  q433-567  Use nau baar pakda gaya aur 113 saal ki saza hui, magar har baar jail se farar ho gaya.
+  q583-741  1996 mein 84 saal ki umar mein woh aakhiri baar station se gayab hua, aur aaj tak wapas nahi mila!
+quadro de cada palavra:
+  Is@3 bande@8 ne@16 Taj@19 Mahal,@29 Lal@35 Qila@44 aur@51 Parliament@62 House@84 tak@90 bech@92 diya@97 tha!@103 Asli@122 naam@131 tha@136 Mithilesh@141 Kumar@153 Srivastava,@160 lekin@188 poora@196 desh@202 use@209 Natwarlal@214 ke@227 naam@231 se@235 jaanta@238 hai.@246 Bihar@265 ke@276 is@279 thag@282 ne@287 Rashtrapati@292 Bhavan@306 aur@310 545@320 sansadon@350 samet@358 Sansad@369 Bhavan@376 ke@384 bhi@387 farzi@392 saude@399 kar@407 diye.@410 Use@433 nau@440 baar@445 pakda@450 gaya@454 aur@461 113@471 saal@492 ki@498 saza@501 hui,@508 magar@527 har@535 baar@539 jail@544 se@549 farar@552 ho@560 gaya.@562 1996@583 mein@612 84@616 saal@628 ki@632 umar@634 mein@637 woh@650 aakhiri@655 baar@664 station@670 se@680 gayab@683 hua,@690 aur@705 aaj@708 tak@713 wapas@721 nahi@729 mila!@732

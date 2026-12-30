@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 24.1 s -> no plano use NQ = 746
+  q0-147  2001 mein poori Dilli ek aise rahasyamai Monkey-Man se dar gayi thi jo shayad kabhi tha hi nahi!
+  q160-297  May 2001 mein East Delhi ki chhaton par kaale baalon aur chamakti aankhon wale jaanwar ki afwahein faili.
+  q310-425  Log itne dare ki garmi mein bhi chhat par sona band kar diya aur laathi lekar pehra dene lage!
+  q440-559  Police ko bhi sadkon par patrol badhani padi aur kai log sirf parchhai dekhkar hi kood pade.
+  q583-721  Aakhir mein scientists aur police ne maana ki yeh Monkey-Man koi bhoot nahi, balki mass hysteria tha!
+quadro de cada palavra:
+  2001@0 mein@19 poori@24 Dilli@33 ek@42 aise@56 rahasyamai@62 Monkey-Man@76 se@85 dar@88 gayi@93 thi@97 jo@114 shayad@118 kabhi@127 tha@133 hi@138 nahi!@141 May@160 2001@167 mein@183 East@189 Delhi@195 ki@204 chhaton@206 par@214 kaale@225 baalon@233 aur@241 chamakti@244 aankhon@256 wale@263 jaanwar@269 ki@276 afwahein@279 faili.@288 Log@310 itne@320 dare@326 ki@333 garmi@345 mein@353 bhi@357 chhat@359 par@364 sona@368 band@374 kar@379 diya@382 aur@388 laathi@391 lekar@399 pehra@406 dene@413 lage!@417 Police@440 ko@449 bhi@452 sadkon@454 par@464 patrol@467 badhani@479 padi@486 aur@506 kai@510 log@517 sirf@521 parchhai@526 dekhkar@536 hi@545 kood@547 pade.@552 Aakhir@583 mein@592 scientists@596 aur@611 police@613 ne@622 maana@623 ki@639 yeh@643 Monkey-Man@645 koi@660 bhoot@663 nahi,@671 balki@684 mass@694 hysteria@704 tha!@716

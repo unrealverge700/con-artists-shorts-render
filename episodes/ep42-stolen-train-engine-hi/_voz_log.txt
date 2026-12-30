@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 23.1 s -> no plano use NQ = 718
+  q0-115  Bihar mein choron ne ek surang khod kar poora diesel train engine tukde-tukde kar ke chura liya!
+  q133-259  2022 mein Begusarai ke Garhara railway yard mein ek purana engine marammat ke liye khada tha.
+  q270-403  Choron ne deewar ke neeche se ek secret tunnel khodi aur roz raat ko engine ke parts kaat kar le jaate.
+  q414-533  Boriyaan bhar-bhar kar pahiye aur taamba Muzaffarpur ke kabaad godam mein chupaye jaate rahe!
+  q549-694  Jab RPF ne ek aadmi ko surang se nikalte pakda, toh godam se train engine ke 13 bore baramad hue!
+quadro de cada palavra:
+  Bihar@0 mein@9 choron@13 ne@21 ek@22 surang@25 khod@33 kar@39 poora@44 diesel@54 train@62 engine@72 tukde-tukde@78 kar@93 ke@97 chura@101 liya!@107 2022@133 mein@154 Begusarai@158 ke@171 Garhara@174 railway@183 yard@191 mein@196 ek@210 purana@214 engine@224 marammat@232 ke@240 liye@244 khada@247 tha.@252 Choron@270 ne@279 deewar@281 ke@291 neeche@294 se@301 ek@305 secret@306 tunnel@316 khodi@323 aur@342 roz@345 raat@354 ko@359 engine@363 ke@370 parts@373 kaat@382 kar@387 le@390 jaate.@394 Boriyaan@414 bhar-bhar@428 kar@436 pahiye@440 aur@447 taamba@451 Muzaffarpur@471 ke@486 kabaad@490 godam@499 mein@506 chupaye@511 jaate@520 rahe!@526 Jab@549 RPF@559 ne@567 ek@568 aadmi@572 ko@579 surang@582 se@589 nikalte@592 pakda,@601 toh@622 godam@624 se@636 train@641 engine@651 ke@657 13@664 bore@671 baramad@677 hue!@689

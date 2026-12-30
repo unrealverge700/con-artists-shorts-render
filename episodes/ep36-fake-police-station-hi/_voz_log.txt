@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 23.3 s -> no plano use NQ = 723
+  q0-129  Bihar mein ek gang ne asli thane se sirf 500 metre door poora farzi police station chala diya!
+  q143-270  2022 mein Banka ke ek guest house mein aath mahine tak nakli daroga aur sipahi baith rahe the.
+  q284-416  Woh gaon ke logon ko 500 rupaye roz ki dihadi par police ki wardi pehna kar duty par lagate the!
+  q430-569  Jo log complaint likhwane aate, unse FIR ke naam par paise aur naukri ka jhansa dekar rishwat li jaati thi.
+  q585-698  Yeh khel tab khatam hua jab asli police ne do nakli sipahiyon ke haath mein desi katta dekh liya!
+quadro de cada palavra:
+  Bihar@0 mein@11 ek@18 gang@23 ne@25 asli@30 thane@36 se@44 sirf@47 500@55 metre@68 door@76 poora@81 farzi@90 police@99 station@108 chala@117 diya!@122 2022@143 mein@164 Banka@170 ke@178 ek@181 guest@184 house@192 mein@200 aath@206 mahine@213 tak@220 nakli@226 daroga@234 aur@243 sipahi@246 baith@256 rahe@261 the.@266 Woh@284 gaon@285 ke@295 logon@298 ko@304 500@306 rupaye@319 roz@327 ki@333 dihadi@336 par@346 police@359 ki@368 wardi@370 pehna@376 kar@384 duty@388 par@396 lagate@399 the!@413 Jo@430 log@435 complaint@438 likhwane@449 aate,@459 unse@475 FIR@484 ke@495 naam@497 par@503 paise@506 aur@516 naukri@518 ka@527 jhansa@530 dekar@538 rishwat@546 li@555 jaati@557 thi.@563 Yeh@585 khel@588 tab@595 khatam@600 hua@606 jab@613 asli@616 police@623 ne@632 do@633 nakli@639 sipahiyon@645 ke@658 haath@661 mein@668 desi@671 katta@679 dekh@686 liya!@692

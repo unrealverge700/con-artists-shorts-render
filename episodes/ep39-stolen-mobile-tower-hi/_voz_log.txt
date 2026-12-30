@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 22.1 s -> no plano use NQ = 687
+  q0-133  Pul chori hone ke baad Patna mein choron ne 19 lakh rupaye ka poora mobile tower hi gayab kar diya!
+  q143-267  November 2022 mein chor telecom company ke officer bankar ek makaan malik ke paas pahunche.
+  q276-368  Unhone kaha ki tower mein kharabi hai aur company use yahan se hata rahi hai.
+  q375-528  Makaan malik dekhte rahe aur choron ne din-dahade 29 foot uncha tower khol kar truck mein laad liya!
+  q540-663  Asli company ke log jab check karne pahunche, tab pata chala wahan sirf chaar khali pillar bache hain!
+quadro de cada palavra:
+  Pul@0 chori@3 hone@12 ke@18 baad@21 Patna@27 mein@35 choron@39 ne@47 19@60 lakh@68 rupaye@73 ka@87 poora@90 mobile@97 tower@107 hi@115 gayab@117 kar@123 diya!@127 November@143 2022@152 mein@174 chor@178 telecom@189 company@201 ke@211 officer@215 bankar@224 ek@229 makaan@233 malik@242 ke@248 paas@251 pahunche.@257 Unhone@276 kaha@284 ki@289 tower@293 mein@300 kharabi@303 hai@314 aur@324 company@327 use@339 yahan@344 se@349 hata@354 rahi@358 hai.@361 Makaan@375 malik@385 dekhte@392 rahe@402 aur@415 choron@417 ne@428 din-dahade@431 29@456 foot@468 uncha@478 tower@485 khol@493 kar@501 truck@506 mein@513 laad@516 liya!@522 Asli@540 company@548 ke@558 log@561 jab@567 check@570 karne@576 pahunche,@582 tab@600 pata@604 chala@611 wahan@617 sirf@622 chaar@630 khali@637 pillar@645 bache@652 hain!@658

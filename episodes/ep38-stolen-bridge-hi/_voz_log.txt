@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 22.2 s -> no plano use NQ = 691
+  q0-141  Bihar mein chor din-dahade 60 foot lamba aur 500 tonne bhari lohe ka pul hi chura le gaye!
+  q152-283  April 2022 mein Rohtas zille mein kuch log khud ko irrigation department ka officer bata kar aaye.
+  q283-403  Unke paas bulldozer, gas cutter aur trucks the, isliye gaon walon ko laga sarkari kaam chal raha hai!
+  q418-526  Teen din tak sabke saamne pul kata aur trucks mein bhar kar kabaad ki tarah gayab kar diya gaya.
+  q539-666  Jab asli afsaron ne poocha pul kahan hai, tab pata chala ki poore gaon ka pul chori ho chuka hai!
+quadro de cada palavra:
+  Bihar@0 mein@12 chor@16 din-dahade@22 60@34 foot@47 lamba@54 aur@69 500@76 tonne@89 bhari@97 lohe@106 ka@112 pul@116 hi@121 chura@126 le@132 gaye!@135 April@152 2022@156 mein@180 Rohtas@186 zille@196 mein@201 kuch@205 log@210 khud@214 ko@219 irrigation@223 department@236 ka@251 officer@252 bata@261 kar@264 aaye.@279 Unke@283 paas@286 bulldozer,@293 gas@308 cutter@316 aur@322 trucks@324 the,@333 isliye@345 gaon@353 walon@359 ko@365 laga@367 sarkari@372 kaam@384 chal@389 raha@393 hai!@396 Teen@418 din@424 tak@429 sabke@432 saamne@439 pul@448 kata@454 aur@459 trucks@465 mein@473 bhar@477 kar@482 kabaad@488 ki@497 tarah@499 gayab@504 kar@511 diya@514 gaya.@520 Jab@539 asli@545 afsaron@552 ne@560 poocha@562 pul@571 kahan@576 hai,@582 tab@601 pata@605 chala@611 ki@618 poore@621 gaon@629 ka@637 pul@639 chori@644 ho@652 chuka@653 hai!@661

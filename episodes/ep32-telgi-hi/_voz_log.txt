@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 25.5 s -> no plano use NQ = 789
+  q0-146  Kya aap soch sakte hain ki kisi ne nakli sarkari stamp paper chhapkar 20 hazar crore ka scam kar diya?
+  q159-304  Abdul Karim Telgi ne shuru mein fal aur sabzi bechi, phir 1994 mein stamp paper ka licence le liya.
+  q315-462  Usne stamp paper ki kami dekhi aur apni printing press lagakar asli jaise nakli kagaz chhapne shuru kar diye.
+  q473-606  Banks, courts aur sarkari daftar bhi uske nakli stamp paper ko asli samajhkar istemal karte rahe!
+  q618-764  2003 mein parda phash hua aur is 20 se 30 hazar crore ke scam par poori web series ban gayi!
+quadro de cada palavra:
+  Kya@0 aap@3 soch@8 sakte@14 hain@21 ki@25 kisi@27 ne@36 nakli@39 sarkari@47 stamp@59 paper@68 chhapkar@75 20@99 hazar@109 crore@115 ka@122 scam@126 kar@134 diya?@138 Abdul@159 Karim@166 Telgi@174 ne@184 shuru@188 mein@195 fal@200 aur@202 sabzi@206 bechi,@215 phir@233 1994@235 mein@273 stamp@276 paper@280 ka@287 licence@291 le@297 liya.@299 Usne@315 stamp@323 paper@332 ki@339 kami@343 dekhi@349 aur@357 apni@360 printing@366 press@377 lagakar@384 asli@403 jaise@412 nakli@420 kagaz@428 chhapne@437 shuru@446 kar@451 diye.@454 Banks,@473 courts@486 aur@493 sarkari@496 daftar@507 bhi@516 uske@520 nakli@526 stamp@534 paper@543 ko@551 asli@564 samajhkar@571 istemal@582 karte@591 rahe!@599 2003@618 mein@636 parda@641 phash@647 hua@656 aur@670 is@673 20@675 se@682 30@688 hazar@698 crore@704 ke@711 scam@715 par@724 poori@732 web@740 series@744 ban@753 gayi!@758

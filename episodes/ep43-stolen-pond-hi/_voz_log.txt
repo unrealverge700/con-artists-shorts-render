@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 23.0 s -> no plano use NQ = 715
+  q0-125  Pul, tower aur train engine ke baad Bihar mein logon ne raaton-raat poora talaab hi chura liya!
+  q141-280  December 2023 mein Darbhanga ka 36 decimal bada sarkari talaab Neem Pokhar achanak gayab ho gaya.
+  q294-419  Zameen mafia ne raat ke andhere mein mitti daal kar poora talaab bhar diya aur upar jhopdi bana di!
+  q433-540  Subah jab mohalle wale uthe, toh paani ki jagah seedhi zameen dekhkar sabke hosh ud gaye.
+  q540-690  Bawaal machne par district administration ne farzi kagaz radd kiye aur talaab ko khudwa kar wapas laya gaya!
+quadro de cada palavra:
+  Pul,@0 tower@4 aur@20 train@24 engine@33 ke@39 baad@42 Bihar@50 mein@59 logon@65 ne@71 raaton-raat@75 poora@94 talaab@99 hi@110 chura@112 liya!@118 December@141 2023@149 mein@172 Darbhanga@177 ka@189 36@192 decimal@210 bada@216 sarkari@219 talaab@229 Neem@242 Pokhar@248 achanak@257 gayab@265 ho@273 gaya.@276 Zameen@294 mafia@303 ne@313 raat@317 ke@323 andhere@327 mein@336 mitti@340 daal@348 kar@353 poora@357 talaab@365 bhar@373 diya@377 aur@390 upar@394 jhopdi@400 bana@410 di!@415 Subah@433 jab@440 mohalle@443 wale@452 uthe,@458 toh@473 paani@475 ki@485 jagah@488 seedhi@496 zameen@504 dekhkar@514 sabke@522 hosh@532 ud@534 gaye.@536 Bawaal@540 machne@562 par@568 district@570 administration@580 ne@600 farzi@603 kagaz@613 radd@619 kiye@627 aur@640 talaab@643 ko@653 khudwa@657 kar@666 wapas@671 laya@680 gaya!@683

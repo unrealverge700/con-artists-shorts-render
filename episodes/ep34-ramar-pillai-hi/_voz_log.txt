@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 25.6 s -> no plano use NQ = 791
+  q0-157  1996 mein Tamil Nadu ke ek aadmi ne daava kiya ki woh paani aur jadi-booti ubaalkar petrol bana sakta hai!
+  q169-339  Ramar Pillai ke is herbal petrol ki kimat sirf 10 se 15 rupaye litre thi, jab asli petrol 35 rupaye tha.
+  q339-458  Media aur bade neta bhi itne khush hue ki use patent aur zameen tak dene ki baatein hone lagi!
+  q470-594  Magar IIT Madras aur Dehradun ke scientists ne test kiya toh saara jhoot saamne aa gaya.
+  q605-767  CBI ne pakda ki woh chemicals aur naphtha milakar bech raha tha, aur usne 2 crore 27 lakh rupaye kama liye the!
+quadro de cada palavra:
+  1996@0 mein@24 Tamil@28 Nadu@34 ke@42 ek@45 aadmi@48 ne@56 daava@58 kiya@66 ki@82 woh@84 paani@87 aur@99 jadi-booti@102 ubaalkar@117 petrol@129 bana@140 sakta@145 hai!@153 Ramar@169 Pillai@180 ke@189 is@193 herbal@198 petrol@204 ki@214 kimat@219 sirf@234 10@240 se@246 15@251 rupaye@258 litre@266 thi,@272 jab@283 asli@287 petrol@294 35@304 rupaye@318 tha.@336 Media@339 aur@348 bade@351 neta@357 bhi@365 itne@367 khush@374 hue@381 ki@394 use@396 patent@401 aur@414 zameen@417 tak@425 dene@428 ki@435 baatein@438 hone@446 lagi!@450 Magar@470 IIT@480 Madras@487 aur@500 Dehradun@503 ke@515 scientists@518 ne@532 test@535 kiya@543 toh@558 saara@561 jhoot@570 saamne@576 aa@586 gaya.@587 CBI@605 ne@610 pakda@620 ki@629 woh@633 chemicals@637 aur@651 naphtha@653 milakar@662 bech@671 raha@677 tha,@681 aur@696 usne@699 2@706 crore@713 27@720 lakh@737 rupaye@741 kama@748 liye@755 the!@760

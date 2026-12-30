@@ -1,0 +1,12 @@
+   compilando...
+tempo de cada palavra achado casando os sons do roteiro com a gravacao.
+Se voce falou algo diferente do roteiro, corrija o roteiro.tsv. O whisper.cpp e gratis e opcional: com ele instalado e um modelo em
+~/.cache/whisper.cpp (ou na variavel WHISPER_MODELO), este comando tambem confere se a fala bate com o texto.
+gravacao de 23.5 s -> no plano use NQ = 728
+  q0-111  Gujarat mein logon ne asli highway ke bagal mein hi poora farzi toll plaza khada kar diya!
+  q121-264  Morbi zille mein NHAI ke asli toll se sirf 600 metre door private zameen par yeh nakli rasta banaya gaya.
+  q273-417  Asli toll par 110 se 595 rupaye lagte the, lekin farzi toll wale aadhe se bhi kam lete the!
+  q424-576  Truck drivers ne paisa bachane ke chakkar mein isi saste bypass ko chuna aur dedh saal tak kisi ko shaq nahi hua.
+  q584-703  Jab police ko pata chala, tab tak aarop hai ki woh lagbhag 75 crore rupaye vasool chuke the!
+quadro de cada palavra:
+  Gujarat@0 mein@11 logon@16 ne@23 asli@27 highway@34 ke@43 bagal@46 mein@54 hi@59 poora@60 farzi@71 toll@80 plaza@86 khada@94 kar@100 diya!@104 Morbi@121 zille@130 mein@137 NHAI@149 ke@154 asli@158 toll@165 se@172 sirf@176 600@183 metre@193 door@201 private@206 zameen@218 par@227 yeh@230 nakli@234 rasta@243 banaya@250 gaya.@256 Asli@273 toll@282 par@289 110@293 se@304 595@308 rupaye@331 lagte@336 the,@343 lekin@356 farzi@363 toll@372 wale@378 aadhe@386 se@394 bhi@397 kam@401 lete@405 the!@411 Truck@424 drivers@429 ne@440 paisa@443 bachane@451 ke@461 chakkar@463 mein@473 isi@484 saste@490 bypass@498 ko@509 chuna@512 aur@527 dedh@531 saal@539 tak@545 kisi@549 ko@556 shaq@559 nahi@565 hua.@570 Jab@584 police@588 ko@597 pata@599 chala,@605 tab@620 tak@623 aarop@629 hai@639 ki@642 woh@646 lagbhag@647 75@658 crore@672 rupaye@677 vasool@684 chuke@692 the!@698
