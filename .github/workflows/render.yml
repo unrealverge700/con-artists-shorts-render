@@ -32,7 +32,6 @@ jobs:
       fail-fast: false
       matrix:
         episode:
-          - ep21-cassie-chadwick
           - ep22-arthur-ferguson
           - ep23-sarah-howe
           - ep24-william-thompson
