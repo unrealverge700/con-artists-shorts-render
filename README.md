@@ -34,3 +34,18 @@ Click any `.mp4` link below, then click **Download raw file** (top-right button)
 | EP-28 | [ep28-george-psalmanazar-720p.mp4](ep28-george-psalmanazar-720p.mp4) | `720 × 1280` | `29.80 s` | `26M` | Native render (`720p --raios 2`) |
 | EP-29 | [ep29-gert-postel-720p.mp4](ep29-gert-postel-720p.mp4) | `720 × 1280` | `32.80 s` | `29M` | Native render (`720p --raios 2`) |
 | EP-30 | [ep30-spaghetti-tree-720p.mp4](ep30-spaghetti-tree-720p.mp4) | `720 × 1280` | `31.83 s` | `27M` | Native render (`720p --raios 2`) |
+
+## Upscaled `1080p` Batch (`1080 × 1920` — EP-21 to EP-30)
+
+| Episode | File | Resolution | Duration | Size | Source |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| EP-21 | [ep21-cassie-chadwick-1080p.mp4](ep21-cassie-chadwick-1080p.mp4) | `1080 × 1920` | `29.00 s` | `44M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-22 | [ep22-arthur-ferguson-1080p.mp4](ep22-arthur-ferguson-1080p.mp4) | `1080 × 1920` | `33.67 s` | `46M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-23 | [ep23-sarah-howe-1080p.mp4](ep23-sarah-howe-1080p.mp4) | `1080 × 1920` | `29.47 s` | `45M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-24 | [ep24-william-thompson-1080p.mp4](ep24-william-thompson-1080p.mp4) | `1080 × 1920` | `30.90 s` | `44M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-25 | [ep25-mary-toft-1080p.mp4](ep25-mary-toft-1080p.mp4) | `1080 × 1920` | `32.00 s` | `45M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-26 | [ep26-james-reavis-1080p.mp4](ep26-james-reavis-1080p.mp4) | `1080 × 1920` | `32.03 s` | `46M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-27 | [ep27-alves-dos-reis-1080p.mp4](ep27-alves-dos-reis-1080p.mp4) | `1080 × 1920` | `32.23 s` | `47M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-28 | [ep28-george-psalmanazar-1080p.mp4](ep28-george-psalmanazar-1080p.mp4) | `1080 × 1920` | `29.80 s` | `42M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-29 | [ep29-gert-postel-1080p.mp4](ep29-gert-postel-1080p.mp4) | `1080 × 1920` | `32.80 s` | `46M` | Upscaled from `720p` (`Lanczos + unsharp`) |
+| EP-30 | [ep30-spaghetti-tree-1080p.mp4](ep30-spaghetti-tree-1080p.mp4) | `1080 × 1920` | `31.83 s` | `43M` | Upscaled from `720p` (`Lanczos + unsharp`) |
