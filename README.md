@@ -1,4 +1,6 @@
-# Completed Videos — Direct Downloads (`1080 × 1920`)
+# Completed Videos — Direct Downloads
+
+> **Hindi India Shorts (`EP-31` to `EP-43`):** See the separate [`hindi-india/`](hindi-india/) folder for all 13 episodes in both `720p` and `1080p`.
 
 Click any `.mp4` link below, then click **Download raw file** (top-right button) to save it directly:
 
